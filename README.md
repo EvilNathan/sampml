@@ -1,3 +1,25 @@
+# sampml — Rust port (Fase 8)
+
+> **Rust rewrite** for [samp-server-rust](https://github.com/NathanKanaeru/samp-rust),
+> clean-room from the public READMEs + `aimbot_dc.inc` (original source
+> not read). Source: [`rust/crates/plugin-sampml`](rust/crates/plugin-sampml)
+> — the documented ML library in Rust: feature vectors, text dataset
+> reader/writer, RBF SVM classifier with normalization + cross-validated
+> gamma/C, serialize/deserialize, `test()` = positive probability.
+> The original `.inc` declares 0 natives/0 forwards, so the Pawn surface
+> is a new documented `SampML_*` API (not claimed compatible with the
+> unpublished detection-plugin natives; dlib model files are not read).
+> QA: 6 tests; see [`rust/crates/plugin-sampml/QA-LEDGER.md`](rust/crates/plugin-sampml/QA-LEDGER.md).
+> Build: `cd rust && cargo build --release -p plugin-sampml`, or
+> static-link via the server `plugin-sampml` feature.
+>
+> Credits: original sampml by **YashasSamaga**. Licence: MIT
+> (unchanged, see [LICENSE](LICENSE)). Fork of
+> [YashasSamaga/sampml](https://github.com/YashasSamaga/sampml);
+> original docs below.
+
+---
+
 # sampml
 | Travis CI | AppVeyor Linux | AppVeyor Windows |
 | --------- | -------------- | ---------------- |

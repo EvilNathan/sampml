@@ -1,0 +1,11 @@
+[package]
+name = "plugin-sampml"
+version = "0.1.0"
+edition = "2021"
+description = "sampml (YashasSamaga) ditulis ulang Rust di ABI plugin Fase 8: toolkit ML SVM RBF + dataset teks untuk deteksi aimbot"
+license = "MIT"
+[lib]
+name = "plugin_sampml"
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+samp-plugin-sdk = { path = "../samp-plugin-sdk" }

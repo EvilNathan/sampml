@@ -1,0 +1,9 @@
+[package]
+name = "samp-plugin-sdk"
+version = "0.1.0"
+edition = "2021"
+description = "SDK aman di atas ABI plugin Rust SA-MP (Fase 8 P0): trait Plugin, Host, NativeCall, makro export_plugin!"
+
+
+[dependencies]
+samp-plugin-abi = { path = "../samp-plugin-abi" }

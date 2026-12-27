@@ -1,0 +1,15 @@
+[package]
+name = "samp-plugin-abi"
+version = "0.1.0"
+edition = "2021"
+description = "C ABI v1 plugin Rust server SA-MP: tipe repr(C), konstanta, parser signature native"
+license = "MIT"
+
+[lib]
+name = "samp_plugin_abi"
+path = "src/lib.rs"
+
+
+[dependencies]
+# Tanpa dependensi eksternal — std saja. ABI ini harus bisa diimplementasikan
+# ulang persis di bahasa apa pun yang mendukung C ABI.

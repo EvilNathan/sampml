@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["crates/samp-plugin-abi", "crates/samp-plugin-sdk", "crates/plugin-sampml"]
+
+[profile.release]
+debug = false
